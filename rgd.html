@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Registrar General — AJ Consult</title>
+<link rel="stylesheet" href="styles/index.css" />
+</head>
+<body>
+<header>
+  <div class="nav">
+    <img src="/mnt/data/Capture 1.PNG" class="logo-img" alt="logo" />
+    <div class="brand-text"><div class="brand-title">AJ Consult</div><div class="brand-sub">SSNIT • GRA • Registrar General</div></div>
+    <div class="search"><input placeholder="Search…"></div>
+    <div class="actions">
+      <a href="index.html" class="btn alt">Home</a>
+      <a href="ssnit.html" class="btn alt">SSNIT</a>
+      <a href="gra.html" class="btn alt">GRA</a>
+      <a href="rgd.html" class="btn alt">Registrar General</a>
+      <a href="admin.html" class="btn">Admin</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h1>Registrar General Services</h1>
+    <p>Company registration, business name filings, annual returns and constitutional changes.</p>
+  </div>
+  <aside class="hero-right panel">
+    <h3>Quick Actions</h3>
+    <button class="btn" onclick="document.getElementById('reqService').value='RGD'; location.href='index.html#reqForm'">Request RGD Service</button>
+  </aside>
+</section>
+
+<main class="services">
+  <div class="panel">
+    <h3>What we do</h3>
+    <ul>
+      <li>Company formation & name reservation</li>
+      <li>Filing annual returns & changes</li>
+      <li>Certificates & statutory submissions</li>
+    </ul>
+  </div>
+</main>
+
+<footer class="footer panel">
+  <div>© <span id="year4"></span> AJ Consult</div>
+</footer>
+
+<script>
+document.getElementById('year4').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

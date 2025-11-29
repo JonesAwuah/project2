@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GRA Services — AJ Consult</title>
+<link rel="stylesheet" href="styles/index.css" />
+</head>
+<body>
+<header>
+  <div class="nav">
+    <img src="/mnt/data/Capture 1.PNG" class="logo-img" alt="logo" />
+    <div class="brand-text"><div class="brand-title">AJ Consult</div><div class="brand-sub">SSNIT • GRA • Registrar General</div></div>
+    <div class="search"><input placeholder="Search…"></div>
+    <div class="actions">
+      <a href="index.html" class="btn alt">Home</a>
+      <a href="ssnit.html" class="btn alt">SSNIT</a>
+      <a href="gra.html" class="btn alt">GRA</a>
+      <a href="rgd.html" class="btn alt">Registrar General</a>
+      <a href="admin.html" class="btn">Admin</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h1>GRA Services</h1>
+    <p>Tax registration, VAT/GST advisory, filing of returns & tax clearance certificates.</p>
+  </div>
+  <aside class="hero-right panel">
+    <h3>Quick Actions</h3>
+    <button class="btn" onclick="document.getElementById('reqService').value='GRA'; location.href='index.html#reqForm'">Request GRA Service</button>
+  </aside>
+</section>
+
+<main class="services">
+  <div class="panel">
+    <h3>What we do</h3>
+    <ul>
+      <li>Tax registration & TIN support</li>
+      <li>VAT filings and advisory</li>
+      <li>Tax clearance & dispute assistance</li>
+    </ul>
+  </div>
+</main>
+
+<footer class="footer panel">
+  <div>© <span id="year3"></span> AJ Consult</div>
+</footer>
+
+<script>
+document.getElementById('year3').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

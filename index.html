@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AJ Consult — SSNIT • GRA • Registrar General</title>
+<link rel="stylesheet" href="styles/index.css" />
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <img src="/mnt/data/Capture 1.PNG" class="logo-img" alt="AJ Consult logo" />
+    <div class="brand-text">
+      <div class="brand-title">AJ Consult</div>
+      <div class="brand-sub">SSNIT • GRA • Registrar General</div>
+    </div>
+
+    <div class="search"><input placeholder="Search services… (SSNIT, GRA, RGD)"></div>
+
+    <div class="actions">
+      <a href="index.html" class="btn alt">Home</a>
+      <a href="ssnit.html" class="btn alt">SSNIT</a>
+      <a href="gra.html" class="btn alt">GRA</a>
+      <a href="rgd.html" class="btn alt">Registrar General</a>
+      <a href="admin.html" class="btn">Admin</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h1>Your Trusted Partner for Compliance & Filing</h1>
+    <p>We provide fast, accurate SSNIT, GRA and Registrar General services for individuals and businesses.</p>
+    <div class="cta-row">
+      <a class="btn" href="#services">View Services</a>
+      <a class="btn alt" href="ssnit.html">Get Started</a>
+    </div>
+  </div>
+
+  <aside class="hero-right panel">
+    <h3>Quick Links</h3>
+    <div class="quick">
+      <a class="link" href="ssnit.html">SSNIT Services</a>
+      <a class="link" href="gra.html">GRA Services</a>
+      <a class="link" href="rgd.html">Registrar General</a>
+    </div>
+  </aside>
+</section>
+
+<main class="services" id="services">
+  <h2>Core Services</h2>
+
+  <div class="service-grid">
+    <article class="service-card" onclick="location.href='ssnit.html'">
+      <h3>SSNIT Services</h3>
+      <p>Registration, monthly returns, reconciliations and clearance certificates.</p>
+    </article>
+
+    <article class="service-card" onclick="location.href='gra.html'">
+      <h3>GRA Services</h3>
+      <p>Tax registration, filings, VAT, clearance certificates and advisory.</p>
+    </article>
+
+    <article class="service-card" onclick="location.href='rgd.html'">
+      <h3>Registrar General</h3>
+      <p>Company registration, business name filings, annual returns and changes.</p>
+    </article>
+  </div>
+</main>
+
+<section class="request panel">
+  <h3>Request a Service</h3>
+  <form id="reqForm">
+    <div class="field"><label>Name</label><input id="name" required></div>
+    <div class="field"><label>Phone</label><input id="phone" required></div>
+    <div class="field"><label>Service</label>
+      <select id="selectedService">
+        <option>SSNIT</option><option>GRA</option><option>Registrar General</option>
+      </select>
+    </div>
+    <div class="field"><label>Message</label><textarea id="msg"></textarea></div>
+    <div style="text-align:right"><button class="btn" type="submit">Submit Request</button></div>
+  </form>
+</section>
+
+<footer class="footer panel">
+  <div>© <span id="year"></span> AJ Consult</div>
+  <div>Trusted compliance services — SSNIT • GRA • Registrar General</div>
+</footer>
+
+<script src="scripts/index.js"></script>
+</body>
+</html>
+
